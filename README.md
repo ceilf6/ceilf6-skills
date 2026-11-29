@@ -153,6 +153,14 @@ repo-guard 通过 git submodule 引用本仓库，运行时始终拉取最新版
 
 ---
 
+# review-board
+
+面向多 CLI / 多厂商模型的本地文件讨论区（Review Board）协作评审与迭代完善 skill，以 Git 子模块形式链接至 [ceilf6/review-board](https://github.com/ceilf6/review-board)，用于同时覆盖技术方案（`plan`）与代码变更（`code`）的多轮交叉评审闭环。
+
+核心能力包括：只读分离源码快照（`docs` / `commits` / `worktree`）与二进制补丁绑定、住宅代理出口校验门禁、输出视野隔离与隐私自检闸门、跨 CLI 无头并发派发（`codex` / `agy` / `dsh` / `claude`）与交互占席凭据（`join` / `submit --ticket`）、稳定意见编号与三账本结算（`deferred.md` 冻结不触达项防死抠、`backlog.md` 沉淀池、`history.md` 裁决流水）、跨厂商独立票数与 `reviewed_head_sha` 对齐生成的 `cr-summary.md`，以及面向空闲 Codex 作者会话的自动唤醒与去重补发。可通过 `./review-board/install.sh` 一键将技能软链至 `~/.claude/skills`、`~/.codex/skills`、`~/.agents/skills` 与 `~/.local/bin/review-board`。
+
+---
+
 ## Friendly Links
 
 - [Linux.do](https://linux.do/) - Chinese AI learning and developer community.
