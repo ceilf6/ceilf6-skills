@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人站 HTTPS 证书维护"
+  short_description: "核实个人站源站与 CDN 证书，检查续期、授权、同步和回退"
+  default_prompt: "用 $wjh-cdn-cert 核对网站两个域名的 CDN 证书和源站续期状态，先做只读检查。"
