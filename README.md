@@ -92,7 +92,7 @@
 
 ## 与 repo-guard 的关系
 
-本仓库中的 `code-reviewer` 和 `issue-reviewer` skill 被 [ceilf6/repo-guard](https://github.com/ceilf6/repo-guard) 作为 GitHub Action 的评审知识源使用。
+本仓库中的 `code-reviewer` 和 `issue-reviewer` skill 被 [ceilf6/repo-guard](https://github.com/ceilf6/repo-guard)（当前处于稳定维护期，面向云端 GitHub Action 自动初审与 Issue 分诊；本地多 Agent CLI 主力协作评审见下文的 [`review-board`](#review-board)）作为评审知识源使用。
 
 | 仓库                             | 职责                                                         |
 | -------------------------------- | ------------------------------------------------------------ |
